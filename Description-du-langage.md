@@ -1,4 +1,4 @@
-# Le langage
+# Description du langage
 
 Le langage d'entrée est un pseudo-code en français. Celui-ci est composé d'au moins une fonction. Cette fonction doit être déclarée en tout premier (1ère ligne du fichier), il s'agit de la fonction principale.
 
@@ -13,9 +13,16 @@ fin
 
 ### Appelle d'une fonction
 
+#### Sans Argument
 
 ```
 appelle foo()
+```
+
+#### Avec arguments
+
+```
+appelle foo(arg1, arg2, ...)
 ```
 
 ### Retourner une valeur
@@ -30,7 +37,11 @@ debut
 fin
 ```
 
-Afin de récupérer la valeur depuis la fonction appelante
+Afin de récupérer la valeur, on appelle la fonction retournant la valeur de la manière suivante :
+
+```
+appelle foo() donne <variable>
+```
 
 ## Boucles _while_
 
