@@ -25,15 +25,15 @@ appelle foo()
 appelle foo(arg1, arg2, ...)
 ```
 
-### Retourner une valeur
+### Retour d'une valeur
 
-Pour retourner une valeur depuis une fonction, on utilise le mot clé ```retourne```. Voici un exemple :
+Pour retourner une valeur (stockée dans une variable) depuis une fonction, on utilise le mot clé ```retourne```. Voici un exemple :
 
 ```
 function foo()
 debut
   ...
-  retourne <variable | valeur>
+  retourne <variable>
 fin
 ```
 
