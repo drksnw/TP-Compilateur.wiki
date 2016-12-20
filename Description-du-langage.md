@@ -66,11 +66,11 @@ Exemple :
 
 ## Assignation de variable
 
-L'assignation se fait grâce au simbole (__=__), on peut assigner à une variable le type de valeurs suivantes :
+L'assignation se fait grâce au signe __=__, on peut assigner à une variable le type de valeurs suivantes :
 
 * Valeur entière
 * Chaîne de caractère
-  * Délimitée par des guillemets ("...")
+  * Délimitée par des guillemets (__"..."__)
 
 Exemple
 
@@ -93,9 +93,9 @@ finsi
 
 Liste des comparaisons
 
-* Plus grand (>)
-* Plus petit (<)
-* Egal (==)
+* Plus grand (__>__)
+* Plus petit (__<__)
+* Egal (__==__)
 
 ## Affichage d'une valeur
 
