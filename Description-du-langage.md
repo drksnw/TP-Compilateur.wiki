@@ -89,8 +89,6 @@ sinon
 finsi
 ```
 
-La condition est une simple comparaison.
-
 ## Comparaisons
 
 Liste des comparaisons
