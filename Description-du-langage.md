@@ -43,7 +43,7 @@ Afin de récupérer la valeur, on appelle la fonction retournant la valeur de la
 appelle foo() donne <variable>
 ```
 
-## Boucles _while_
+## Boucle _while_
 
 ```
 tant que <comparaison> faire
