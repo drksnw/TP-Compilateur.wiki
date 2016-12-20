@@ -43,27 +43,6 @@ Afin de récupérer la valeur, on appelle la fonction retournant la valeur de la
 appelle foo() donne <variable>
 ```
 
-## Boucle _while_
-
-```
-tant que <comparaison> faire
-  ...
-fintantque
-```
-
-## Opérations mathématiques
-
-Liste des opération mathématiques
-
-* Addition (__+__)
-* Soustraction (__-__)
-* Multiplication (__*__)
-* Division (__/__)
-
-> L'addition et la multiplication sont également valable pour les chaînes de caractères
-
-Exemple :
-
 ## Assignation de variable
 
 L'assignation se fait grâce au signe __=__, on peut assigner à une variable le type de valeurs suivantes :
@@ -79,6 +58,34 @@ i = 10
 s = "Hello"
 ```
 
+## Opérations mathématiques
+
+Liste des opération mathématiques
+
+* Addition (__+__)
+* Soustraction (__-__)
+* Multiplication (__*__)
+* Division (__/__)
+
+> L'addition et la multiplication sont également valable pour les chaînes de caractères
+
+## Comparaisons
+
+Liste des comparaisons
+
+* Plus grand (__>__)
+* Plus petit (__<__)
+* Egal (__==__)
+
+
+## Boucle _while_
+
+```
+tant que <comparaison> faire
+  ...
+fintantque
+```
+
 ## Condition
 
 ```
@@ -88,14 +95,6 @@ sinon
   ...
 finsi
 ```
-
-## Comparaisons
-
-Liste des comparaisons
-
-* Plus grand (__>__)
-* Plus petit (__<__)
-* Egal (__==__)
 
 ## Affichage d'une valeur
 
