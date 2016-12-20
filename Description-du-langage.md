@@ -35,7 +35,7 @@ Afin de récupérer la valeur depuis la fonction appelante
 ## Boucles _while_
 
 ```
-tant que <condition> faire
+tant que <comparaison> faire
   ...
 fintantque
 ```
@@ -68,10 +68,10 @@ i = 10
 s = "Hello"
 ```
 
-## Testes
+## Condition
 
 ```
-si <condition> alors
+si <comparaison> alors
   ...
 sinon
   ...
