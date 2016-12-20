@@ -32,7 +32,7 @@ fin
 
 Afin de récupérer la valeur depuis la fonction appelante
 
-## Les boucles _while_
+## Boucles _while_
 
 ```
 tant que <condition> faire
