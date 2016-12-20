@@ -55,10 +55,10 @@ fintantque
 
 Liste des opération mathématiques
 
-* Addition (+)
-* Soustraction (-)
-* Multiplication (*)
-* Division (/)
+* Addition (__+__)
+* Soustraction (__-__)
+* Multiplication (__*__)
+* Division (__/__)
 
 > L'addition et la multiplication sont également valable pour les chaînes de caractères
 
