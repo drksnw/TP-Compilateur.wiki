@@ -81,19 +81,7 @@ Voici la liste des opération mathématiques qu'il est possible d'effectuer. Ces
 * Multiplication (__*__)
 * Division (__/__)
 
-> L'addition et la multiplication sont également valable pour les chaînes de caractères.
-
-Exemple :
-
-```
-3 * "Hello"
-```
-
-Le résultat est le suivant :
-
-```
-HelloHelloHello
-```
+> Valable uniquement avec des valeurs entières.
 
 ## Comparaisons
 
@@ -133,6 +121,38 @@ Pour afficher une valeur ou la valeur d'une variable, on utilise le mot clé ```
 
 ```
 affiche <variable | valeur>
+```
+
+La concaténation entre une chaîne de caractères et un nombre est possible. La seule contrainte est que le premier élément doit d'être une chaîne de caractères.
+
+Exemple :
+
+```
+affiche "John a " + 5 + "ans."
+```
+
+Le résultat sera :
+
+```
+John a 5.0 ans.
+```
+
+Par contre le code suivant générera une erreur :
+
+```
+affiche 5 + " kg. de pommes."
+```
+
+Pour remédier à ce problème, on peut faire comme en Java :
+
+```
+affiche "" + 5 + " kg. de pommes."
+```
+
+Le résultat sera alors :
+
+```
+5.0 kg. de pommes.
 ```
 
 ## Entrée d'une valeur
