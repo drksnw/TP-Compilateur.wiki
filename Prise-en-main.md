@@ -19,9 +19,6 @@ Le lancement de l'interpréteur se fait de la manière suivante :
 python interpreter.py <file>
 ```
 
-> __Remarques :__ L'interpéteur ne fonctionne qu'avec la version 3 de python.
-
-
 Le fichier ```<file>``` doit contenir au minimum le code suivant :
 
 ```
