@@ -4,7 +4,7 @@ Le langage d'entrée est un genre de pseudo-code en français inventé pour ce p
 
 De plus, ce langage permet de déclarer et d'appeler d'autres fonctions. Il permet également d'assigner des valeurs à une variable, d'effectuer des opérations arithmétiques et des comparaisons. Avec ce langage, on peut également effectuer des tests et des boucles.
 
-> __Remarque__ : Les sauts de ligne sont importants et doivent être respectés (Pour plus de détails, voir les exemples ci-dessous).
+> __Remarque__ : Les sauts de ligne sont importants et doivent être respectés.
 
 ## Fonctions
 
