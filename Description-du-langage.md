@@ -81,7 +81,19 @@ Voici la liste des opération mathématiques qu'il est possible d'effectuer. Ces
 * Multiplication (__*__)
 * Division (__/__)
 
-> L'addition et la multiplication sont également valable pour les chaînes de caractères
+> L'addition et la multiplication sont également valable pour les chaînes de caractères.
+
+Exemple :
+
+```
+3 * "Hello"
+```
+
+Le résultat est le suivant :
+
+```
+HelloHelloHello
+```
 
 ## Comparaisons
 
