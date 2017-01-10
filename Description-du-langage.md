@@ -1,8 +1,9 @@
 # Description du langage d'entrée
 
-Le langage d'entrée est un genre de pseudo-code en français inventé pour ce projet. Celui-ci est composé d'au moins une fonction. Cette fonction doit être déclarée en tout premier (1ère ligne du fichier), il s'agit de la fonction principale et est exécutée d'office (pas besoin de l'appeller).
+Le langage d'entrée est un genre de pseudo-code en français inventé pour ce projet. Celui-ci est composé d'au moins une fonction. Cette fonction doit être déclarée en tout premier (1ère ligne du fichier), il s'agit de la fonction principale et est exécutée d'office (pas besoin de l'appeler).
 
 De plus, ce langage permet de déclarer et d'appeler d'autres fonctions. Il permet également d'assigner des valeurs à une variable, d'effectuer des opérations arithmétiques et des comparaisons. Avec ce langage, on peut également effectuer des tests et des boucles.
+
 
 > __Remarque__ : Les sauts de ligne sont importants et doivent être respectés.
 
@@ -19,11 +20,11 @@ fin
 
 ### Appelle d'une fonction
 
-Pour appeler une fonction, on utilise le mot clé ```appelle```. Dans l'état actuel, les fonctions ne peut-être appellées que depuis la fonction principale.
+Pour appeler une fonction, on utilise le mot-clé ```appelle```. Dans l'état actuel, les fonctions ne peut-être appelées que depuis la fonction principale.
 
 #### Sans Argument
 
-Pour appeler une fonction sans argument, on utilise le mot clé ```appelle``` suivi du nom de la fonction et de parenthèses vides.
+Pour appeler une fonction sans argument, on utilise le mot-clé ```appelle``` suivi du nom de la fonction et de parenthèses vides.
 
 ```
 appelle foo()
@@ -39,7 +40,7 @@ appelle foo(arg1, arg2, ...)
 
 ### Retour d'une valeur
 
-Pour retourner une valeur (__stockée dans une variable__) depuis une fonction, on utilise le mot clé ```retourne```. Voici un exemple :
+Pour retourner une valeur (__stockée dans une variable__) depuis une fonction, on utilise le mot-clé ```retourne```. Voici un exemple :
 
 ```
 function foo()
@@ -55,7 +56,7 @@ Afin de récupérer la valeur, on appelle la fonction retournant la valeur de la
 appelle foo() donne <variable>
 ```
 
-Le mot clé ```donne``` permet de récupérer la valeur de retour de la fonction et de l'assigner à une variable.
+Le mot-clé ```donne``` permet de récupérer la valeur de retour de la fonction et de l'assigner à une variable.
 
 ## Assignation de variable
 
@@ -74,7 +75,7 @@ s = "Hello"
 
 ## Opérations mathématiques
 
-Voici la liste des opération mathématiques qu'il est possible d'effectuer. Ces opérations peut-être effectuées entre avec deux variables, deux valeurs ou une variable et une valeur.
+Voici la liste des opérations mathématiques qu'il est possible d'effectuer. Ces opérations peuvent être effectuées entre avec deux variables, deux valeurs ou une variable et une valeur.
 
 * Addition (__+__)
 * Soustraction (__-__)
@@ -85,13 +86,13 @@ Voici la liste des opération mathématiques qu'il est possible d'effectuer. Ces
 
 ## Comparaisons
 
-Voici la liste des comparaisons. Ces comparaisons peuvent-être effectuées entre deux variables, deux valeurs ou une variable et une valeur.
+Voici la liste des comparaisons. Ces comparaisons peuvent être effectuées entre deux variables, deux valeurs ou une variable et une valeur.
 
 * Plus grand (__>__)
 * Plus petit (__<__)
 * Egal (__==__)
 
-> Seules les valeurs entières peuvent-être comparées.
+> Seules les valeurs entières peuvent être comparées.
 
 ## Boucle _while_
 
@@ -117,7 +118,7 @@ finsi
 
 ## Affichage d'une valeur
 
-Pour afficher une valeur ou la valeur d'une variable, on utilise le mot clé ```affiche``` suivi de la valeur/variable.
+Pour afficher une valeur ou la valeur d'une variable, on utilise le mot-clé ```affiche``` suivi de la valeur/variable.
 
 ```
 affiche <variable | valeur>
@@ -157,7 +158,7 @@ Le résultat sera alors :
 
 ## Entrée d'une valeur
 
-Afin de récupérer une valeur rentrée par l'utilsateur depuis le terminal, on utilie le mot clé ```lire``` suivi de la variable qui stockera la valeur entrée.
+Afin de récupérer une valeur rentrée par l'utilisateur depuis le terminal, on utilise le mot-clé ```lire``` suivi de la variable qui stockera la valeur entrée.
 
 ```
 lire <variable>
@@ -165,7 +166,7 @@ lire <variable>
 
 ## Nombre aléatoire
 
-Pour tirer un nombre aléatoire et le stocker dans une variable, on utilise le mot clé ```naleat``` suivi de la variable.
+Pour tirer un nombre aléatoire et le stocker dans une variable, on utilise le mot-clé ```naleat``` suivi de la variable.
 
 ```
 naleat <variable>
