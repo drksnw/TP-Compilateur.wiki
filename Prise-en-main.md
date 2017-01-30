@@ -19,7 +19,11 @@ Le lancement de l'interpréteur se fait de la manière suivante :
 python interpreter.py <file>
 ```
 
-Le fichier ```<file>``` doit contenir au minimum le code suivant :
+> __Remarque :__ Le fichier ```<file>``` doit contenir au minimum la fonction _main_ et la première ligne ne peut pas être vide.
+
+### _Hello World_
+
+Voici le code pour afficher le fameux _Hello World !_ :
 
 ```
 fonction main ()
