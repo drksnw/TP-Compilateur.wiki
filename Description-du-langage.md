@@ -1,6 +1,6 @@
 # Description du langage d'entrée
 
-Le langage d'entrée est un genre de pseudo-code en français inventé pour ce projet. Celui-ci est composé d'au moins une fonction. Cette fonction doit être déclarée en tout premier (1ère ligne du fichier), il s'agit de la fonction principale et est exécutée d'office (pas besoin de l'appeler).
+Le langage d'entrée est un genre de pseudo-code en français inventé pour ce projet. Celui-ci est composé d'au moins une fonction principale nommée _main_. Cette dernière peut être déclarée à n'importe quel endroit du fichier. La seule contrainte est que la 1ère ligne du fichier ne soit pas vide, il faut donc déclarer une fonction (la principale ou une autre) en début de fichier. La fonction _main_ est exécutée d'office (pas besoin de l'appeler).
 
 De plus, ce langage permet de déclarer et d'appeler d'autres fonctions. Il permet également d'assigner des valeurs à une variable, d'effectuer des opérations arithmétiques et des comparaisons. Avec ce langage, on peut également effectuer des tests et des boucles.
 
