@@ -37,5 +37,3 @@ Le résultat du code ci-dessus est :
 ```bash
 Hello world !
 ```
-
-> __Remarque :__ Les points importants sont d'avoir la déclaration de la fonction principale en début de fichier et que celle-ci ne soit pas vide.
