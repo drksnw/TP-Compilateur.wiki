@@ -21,7 +21,7 @@ python interpreter.py <file>
 
 > __Remarque :__ Le fichier ```<file>``` doit contenir au minimum la fonction _main_ et la première ligne ne peut pas être vide.
 
-### _Hello World_
+## _Hello World_
 
 Voici le code pour afficher le fameux _Hello World !_ :
 
