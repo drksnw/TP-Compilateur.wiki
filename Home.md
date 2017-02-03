@@ -10,7 +10,7 @@ L'interpréteur doit également générer un fichier contenant le code sous form
 Initialement, l'interpréteur doit être capable d'interpréter le pseudo-code d'entrée contenant les éléments suivants :
 
 * Des fonctions
-  * Appelle d'une fonction dans une autre fonction
+  * Appel d'une fonction dans une autre fonction
 * Affectation de variable (valeur entière)
 * Affichage d'une valeur
 * Condition (if)
