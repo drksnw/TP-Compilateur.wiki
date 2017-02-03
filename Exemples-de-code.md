@@ -10,10 +10,6 @@ debut
     found = 0
     naleat secret
 
-    te = 0
-    appelle testy() donne te
-    affiche te
-
     affiche "Entrez votre nom"
     lire nom
 
@@ -41,11 +37,5 @@ debut
         finsi
     finsi
     retourne val
-fin
-
-fonction testy()
-debut
-  val = 10
-  retourne val
 fin
 ```
