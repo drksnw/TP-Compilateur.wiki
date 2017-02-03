@@ -19,7 +19,7 @@ debut
         appelle teste_nombre(guess,secret) donne found
     fintantque
 
-    affiche "Félicitations "+nom+12
+    affiche "Félicitations "+nom
 
 fin
 
