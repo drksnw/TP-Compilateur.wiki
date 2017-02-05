@@ -75,7 +75,7 @@ s = "Hello"
 
 ## Opérations mathématiques
 
-Voici la liste des opérations mathématiques qu'il est possible d'effectuer. Ces opérations peuvent être effectuées entre avec deux variables, deux valeurs ou une variable et une valeur.
+Voici la liste des opérations mathématiques qu'il est possible d'effectuer. Ces opérations peuvent être effectuées entre deux variables, deux valeurs ou une variable et une valeur.
 
 * Addition (__+__)
 * Soustraction (__-__)
