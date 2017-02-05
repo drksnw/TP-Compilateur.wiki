@@ -18,7 +18,7 @@ debut
 fin
 ```
 
-### Appelle d'une fonction
+### Appel d'une fonction
 
 Pour appeler une fonction, on utilise le mot-clé ```appelle```. Dans l'état actuel, les fonctions ne peut-être appelées que depuis la fonction principale.
 
@@ -32,7 +32,7 @@ appelle foo()
 
 #### Avec arguments
 
-Pour appeler une fonction sans argument, il suffit d'indiquer les arguments entre les parenthèses.
+Pour appeler une fonction avec arguments, il suffit d'indiquer les arguments entre les parenthèses.
 
 ```
 appelle foo(arg1, arg2, ...)
