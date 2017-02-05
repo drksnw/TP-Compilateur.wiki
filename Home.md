@@ -1,6 +1,6 @@
 # Introduction
 
-Ce projet s'inscrit dans le cadre du cours de compilateur. Durant ce projet, on a réalisé un interpréteur en Python.
+Ce projet s'inscrit dans le cadre du cours de compilateur. Durant ce projet, on a réaliser un interpréteur en Python.
 Cet interpréteur interprète du pseudo-code français vers du langage Python. Ce pseudo-code a été inventé pour l'occasion (le langage est expliqué plus en détails dans les chapitres suivant).
 L'interpréteur reçoit comme entrée un fichier texte contenant du pseudo-code et comme sortie toutes valeurs à afficher lors de l'interprétation du code.
 L'interpréteur doit également générer un fichier contenant le code sous forme de lexème et un deuxième fichier contenant un arbre syntaxique.
